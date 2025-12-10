@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/genius-wizard-dev/G18_Ecommerce_Backend
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/genius-wizard-dev/G18_Ecommerce_Frontend
